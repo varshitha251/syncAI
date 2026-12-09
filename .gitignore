@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+.pnp
+.pnp.js
+
+# Python virtual environments & cache
+venv/
+.venv/
+env/
+ai-service/venv/
+ai-service/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build outputs
+dist/
+client/dist/
+build/
+
+# Environment variables
+.env
+client/.env
+server/.env
+ai-service/.env
+*.env.local
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Uploads (keep folder, ignore user-uploaded binaries)
+server/uploads/*
+!server/uploads/.gitkeep
